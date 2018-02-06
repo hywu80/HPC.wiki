@@ -1,0 +1,3 @@
+Welcome to the HPC wiki!
+
+Install GAMS in linux; https://www.gams.com/24.8/docs/userguides/userguide/_u_g__u_n_i_x__i_n_s_t_a_l_l.html. 
